@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Lab — Factor Lattice Atelier</title>
+<meta name="description" content="Real bounded prime-exponent chart and exact integer result."><link rel="canonical" href="https://brajesh31-dev.github.io/factor-lattice-atelier/bench.html">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/seal.svg"></head><body>
+<a class="skip" href="#main">Skip to content</a><header><a class="brand" href="./">FACTOR<br>LATTICE</a>
+<nav aria-label="Main"><a href="./work.html">Plates</a><a href="./bench.html">Lab</a><a href="./notes.html">Notes</a></nav>
+<span class="small">A FICTIONAL<br>NUMBER STUDIO / 01</span></header><main id="main"><section class="intro"><p class="small">LIVE STUDY / 01–60</p><h1>Measure the grain<span>.</span></h1><p>Declare two positive symbolic integers, compare prime exponents and apply one of three elementary operations.</p></section>
+<div class="bench"><section class="plate"><p class="small">APPLIED / DRAFT EXPONENT PLATES</p>
+<div class="plots"><figure><figcaption>Applied exponent chart</figcaption><svg id="graph" viewBox="0 0 400 180" role="img" aria-label="Applied prime exponent chart"></svg></figure>
+<figure><figcaption>Draft exponent chart</figcaption><svg id="draft-graph" viewBox="0 0 400 180" role="img" aria-label="Draft prime exponent chart"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt"></p><p id="factor-receipt"></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable exponent table">
+<table><caption>Applied prime exponents for both inputs and output</caption><thead><tr><th scope="col">Prime</th><th scope="col">A</th><th scope="col">B</th><th scope="col">Output</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>One square mark equals one exponent unit. The A, B and result columns have distinct tints and text labels.
+Rows appear only for primes present in at least one input; number1 has no prime factors.</p></section>
+<aside><p class="small">EDIT / DRAFT</p><label for="a">Integer A (1–60)</label><input id="a" type="number" min="1" max="60" step="1" value="12">
+<label for="b">Integer B (1–60)</label><input id="b" type="number" min="1" max="60" step="1" value="18">
+<label for="op">Operation</label><select id="op"><option value="gcd">Common divisor (minimum)</option>
+<option value="lcm">Common multiple (maximum)</option><option value="product">Product (sum)</option></select>
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p><h2>Study ratios</h2><div id="presets" class="actions"></div>
+<p>Draft changes never mutate the applied state. Use valid bounded integers, Apply, Undo or Reset.</p></aside></div>
+</main><script type="module" src="./app.mjs"></script><footer><a href="./">FACTOR LATTICE</a><a href="./notes.html">Process and privacy</a><span>ORIGINAL SYMBOLIC STUDIES</span></footer></body></html>
