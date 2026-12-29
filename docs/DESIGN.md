@@ -1,0 +1,3 @@
+# Fictional arithmetic atelier
+
+Independent original responsive static portfolio template: dark green tall cover, large system sans typography, paper and saffron, three original SVG studies with geometric mark stacks. Home, Plates, Lab, Notes are canonical. The public Kern Framer listing only supplied broad ordered portfolio hierarchy and typography inspiration. No marketplace source, imagery or distinctive layout copied. Art studies are independent symbolic images, not direct data charts. Lab is an actual prime-factor model; no real application, client claims or contacts. Rebrand static content with rights-cleared original assets.
