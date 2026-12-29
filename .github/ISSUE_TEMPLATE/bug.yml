@@ -1,0 +1,16 @@
+name: Factor or layout discrepancy
+description: Report reproducible symbolic integer behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Symbolic integers, operation and draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed exponent rows, browser and viewport
+    validations:
+      required: true
